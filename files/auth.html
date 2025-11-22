@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="RU-ru">
+<head>
+    <title>OAuth Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        .login-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            text-align: center;
+            color: white;
+        }
+        .yandex { background-color: #fc0; color: black; }
+        .login-btn:hover { opacity: 0.9; }
+    </style>
+</head>
+<body>
+<h1>Добро пожаловать!</h1>
+<p>Выберите способ входа:</p>
+
+<a href="/auth/yandex" class="login-btn yandex">
+    Войти через Яндекс
+</a>
+
+</body>
+</html>

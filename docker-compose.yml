@@ -1,0 +1,7 @@
+services:
+  oauth-demo:
+    build: .
+    env_file: .env
+    restart: on-failure
+    ports:
+      - "8080:8080"
